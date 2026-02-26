@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>10P Flow Builder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-container">
+        <header>
+            <h1>10P Flow Builder</h1>
+            <div id="breadcrumbs">
+                </div>
+        </header>
+
+        <main>
+            <div class="current-move-card">
+                <span id="move-type" class="badge">Starting Position</span>
+                <h2 id="move-name">Full Guard</h2>
+                <p id="move-desc">Standard closed guard. You need to break their posture to initiate the system.</p>
+            </div>
+
+            <div class="next-moves-section">
+                <h3>Select Next Transition</h3>
+                <div id="options-container" class="button-grid">
+                    </div>
+            </div>
+        </main>
+
+        <button class="btn-reset" onclick="resetFlow()">Tap Out / Restart</button>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
